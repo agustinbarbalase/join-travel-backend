@@ -24,6 +24,7 @@ router.use("/users", usersRoutes);
 router.use("/direct-messages", directMessageRoutes);
 router.use("", gamificationRoutes);
 router.use("/cron", cronRoutes);
+router.use("/groups", groupRoutes);
 
 const apiRouter = Router();
 apiRouter.use("/api", router);
