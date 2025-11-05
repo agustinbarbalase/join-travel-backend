@@ -9,6 +9,7 @@ import chatRoutes from "./chat.routes.js";
 import gamificationRoutes from "./gamification.routes.js";
 import cronRoutes from "./cron.routes.js";
 import usersRoutes from "./users.routes.js";
+import directMessageRoutes from "./directMessage.routes.js";
 
 const router = Router();
 
@@ -20,8 +21,10 @@ router.use("/itineraries", itineraryRoutes);
 router.use("/media", mediaRoutes);
 router.use("/chat", chatRoutes);
 router.use("/users", usersRoutes);
+router.use("/direct-messages", directMessageRoutes);
 router.use("", gamificationRoutes);
 router.use("/cron", cronRoutes);
+router.use("/groups", groupRoutes);
 
 const apiRouter = Router();
 apiRouter.use("/api", router);
