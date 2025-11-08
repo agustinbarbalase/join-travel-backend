@@ -45,7 +45,7 @@ export const getUserExpenses = async (req, res, next) => {
 
     res.status(200).json({
       success: true,
-      data: result
+      data: result,
     });
   } catch (error) {
     next(error);
@@ -93,6 +93,7 @@ export const assignExpense = async (req, res, next) => {
 export default {
   createExpense,
   getGroupExpenses,
+  getUserExpenses,
   deleteExpense,
   assignExpense,
 };
