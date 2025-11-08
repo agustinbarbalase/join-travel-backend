@@ -10,6 +10,7 @@ import gamificationRoutes from "./gamification.routes.js";
 import cronRoutes from "./cron.routes.js";
 import usersRoutes from "./users.routes.js";
 import directMessageRoutes from "./directMessage.routes.js";
+import expenseRoutes from "./expense.routes.js";
 
 const router = Router();
 
@@ -25,6 +26,7 @@ router.use("/direct-messages", directMessageRoutes);
 router.use("", gamificationRoutes);
 router.use("/cron", cronRoutes);
 router.use("/groups", groupRoutes);
+router.use("", expenseRoutes);
 
 const apiRouter = Router();
 apiRouter.use("/api", router);
