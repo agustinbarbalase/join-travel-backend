@@ -59,6 +59,7 @@ export const AppDataSource = new DataSource({
     Answer,
     QuestionVote,
     AnswerVote,
+    Notification,
   ],
   migrations: ["./src/migrations/*.js"],
   timezone: "UTC", // Usar UTC para consistencia global
